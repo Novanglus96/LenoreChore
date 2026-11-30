@@ -50,8 +50,13 @@ LABEL maintainer="John Adams"
 # re-added here -- so published images have carried no version label since.
 LABEL version="1.5.2"
 
-# Install nginx, supervisord, and runtime deps
-RUN apt-get update && apt-get install -y --no-install-recommends \
+# Install nginx, supervisord, and runtime deps.
+# `apt-get upgrade` takes Debian's security updates for packages already in the
+# base. The base image lags oldstable-security by days: on 2026-11-29 the newest
+# python:3.11-slim-bookworm still shipped vulnerable libpam, libzstd1, zlib1g,
+# openssl, expat, brotli and apt, which failed the PR scan.
+RUN apt-get update && apt-get upgrade -y \
+    && apt-get install -y --no-install-recommends \
     nginx \
     supervisor \
     netcat-openbsd \
