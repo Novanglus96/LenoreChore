@@ -5,6 +5,13 @@
 
 * take Debian security updates and bump follow-redirects ([9774feb](https://github.com/Novanglus96/LenoreChore/commit/9774febccd5262ee2b4d60fe4e40df0f42e0b605))
 
+## [1.5.3-alpha.1](https://github.com/Novanglus96/LenoreChore/compare/v1.5.2...v1.5.3-alpha.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* take Debian security updates and bump follow-redirects ([9774feb](https://github.com/Novanglus96/LenoreChore/commit/9774febccd5262ee2b4d60fe4e40df0f42e0b605))
+
 ## [1.5.2](https://github.com/Novanglus96/LenoreChore/compare/v1.5.1...v1.5.2) (2026-10-22)
 
 
