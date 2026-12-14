@@ -1,3 +1,11 @@
+## [1.5.3](https://github.com/Novanglus96/LenoreChore/compare/v1.5.2...v1.5.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** bump follow-redirects to 1.16.3 (CVE-2026-116689) ([11829e5](https://github.com/Novanglus96/LenoreChore/commit/11829e567b25f5bb572f8d9e16c94af334512a69))
+* **security:** bump Django to 5.2.20 and apply Debian security updates ([452ef68](https://github.com/Novanglus96/LenoreChore/commit/452ef68439f7c7f15cde9e873746873d9b4030b5))
+
 ## [1.5.2](https://github.com/Novanglus96/LenoreChore/compare/v1.5.1...v1.5.2) (2026-10-22)
 
 
