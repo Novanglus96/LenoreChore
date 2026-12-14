@@ -50,8 +50,9 @@ LABEL maintainer="John Adams"
 # re-added here -- so published images have carried no version label since.
 LABEL version="1.5.2"
 
-# Install nginx, supervisord, and runtime deps
-RUN apt-get update && apt-get install -y --no-install-recommends \
+# Install nginx, supervisord, and runtime deps. The upgrade pulls Debian
+# security fixes newer than the base image (the scan fails on fixable ones).
+RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \
     nginx \
     supervisor \
     netcat-openbsd \
