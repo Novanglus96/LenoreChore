@@ -1,3 +1,11 @@
+## [1.5.4](https://github.com/Novanglus96/LenoreChore/compare/v1.5.3...v1.5.4) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** bump axios to 1.23.0 (CVE-2026-139876) ([069582f](https://github.com/Novanglus96/LenoreChore/commit/069582ff4cd3029b12236b76bc20b6f90fd041f7))
+* **deps:** drop unused vite-plugin-html (domutils CVE-2026-145164/145165) ([b3e9517](https://github.com/Novanglus96/LenoreChore/commit/b3e9517939e8fc1e9b631206b0f4c8434a3c38b9))
+
 ## [1.5.3](https://github.com/Novanglus96/LenoreChore/compare/v1.5.2...v1.5.3) (2026-12-14)
 
 

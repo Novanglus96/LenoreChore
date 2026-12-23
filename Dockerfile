@@ -48,7 +48,7 @@ LABEL maintainer="John Adams"
 # The single-container consolidation replaced backend/Dockerfile and
 # frontend/Dockerfile, each of which carried this label, and it was never
 # re-added here -- so published images have carried no version label since.
-LABEL version="1.5.3"
+LABEL version="1.5.4"
 
 # Install nginx, supervisord, and runtime deps. The upgrade pulls Debian
 # security fixes newer than the base image (the scan fails on fixable ones).
